@@ -1,0 +1,11 @@
+<script>
+const ua = navigator.userAgent;
+
+if (/android/i.test(ua)) {
+  window.location.href = "https://play.google.com/store/apps/details?id=in.unrestdu.app";
+} else if (/iPhone|iPad|iPod/i.test(ua)) {
+  window.location.href = "https://apps.apple.com/in/app/unrest-campus-network/id6777179220";
+} else {
+  window.location.href = "https://unrestdu.in";
+}
+</script>
